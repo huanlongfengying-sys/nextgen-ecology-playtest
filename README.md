@@ -5,3 +5,5 @@ Unofficial fan-project experimental ecology preview, FAMILY-027. Compiled Godot 
 FAMILY-027 adds Pidgey, Pidgeotto and Pidgeot to the mixed ecology, seed resources, nesting, hatching and parental feeding. Five speed settings remain available. Experimental build, not final release.
 
 REFUGE-028 replaces the sparse refuge sprite with native tall grass and adds branch-supported canopy concealment.
+
+ENEMY-029 adds independent natural-enemy awareness, avoidance and physical defensive attacks for Caterpie.
