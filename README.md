@@ -7,3 +7,5 @@ FAMILY-027 adds Pidgey, Pidgeotto and Pidgeot to the mixed ecology, seed resourc
 REFUGE-028 replaces the sparse refuge sprite with native tall grass and adds branch-supported canopy concealment.
 
 ENEMY-029 adds independent natural-enemy awareness, avoidance and physical defensive attacks for Caterpie.
+
+EXP-030: canonical ecological EXP with dynamic source-level and maturity attenuation, fractional retention, actual combat and food settlement, and level progress inspection.
